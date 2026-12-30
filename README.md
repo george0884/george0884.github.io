@@ -9,6 +9,6 @@ Telegram y dónde encontrarme.
 - `.nojekyll`: GitHub Pages publica los archivos tal cual, sin procesarlos.
 
 La publica GitHub Pages desde la rama `main` cada vez que cambia. La web de cada proyecto sigue en su propia dirección
-(por ejemplo, `/linux-ultimate-tools/`).
+(por ejemplo, `/linux-ultimate-tools/` o `/Plaython/`).
 
 🧉 Hecho en Argentina por Oldtheone · [Telegram](https://t.me/The_One_Ultimate_X) · [Grupo GNU/Linux](https://t.me/GNULinuxGrupo)
